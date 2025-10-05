@@ -61,14 +61,14 @@ A full-stack web application for managing canteen orders with real-time inventor
 
 4. **Environment Setup**
    
-   **Backend** (create `codebase/backend/.env`):
+   **Backend** (create `backend/.env`):
    ```env
    PORT=4000
    MONGODB_URI=mongodb://localhost:27017/canteen
    NODE_ENV=development
    ```
 
-   **Frontend** (create `codebase/frontend/.env.local`):
+   **Frontend** (create `frontend/.env.local`):
    ```env
    NEXT_PUBLIC_API_BASE_URL=http://localhost:4000/api
    ```
@@ -86,14 +86,14 @@ A full-stack web application for managing canteen orders with real-time inventor
 
 2. **Start the Backend**
    ```bash
-   cd codebase/backend
+   cd backend
    npm run dev
    ```
    Backend will be available at `http://localhost:4000`
 
 3. **Start the Frontend**
    ```bash
-   cd codebase/frontend
+   cd frontend
    npm run dev
    ```
    Frontend will be available at `http://localhost:3000`
